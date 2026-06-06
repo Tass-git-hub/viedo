@@ -1,0 +1,8 @@
+{
+  "name": "smart-campus-ai",
+  "version": "1.0.0",
+  "description": "AI 赋能 · 智慧校园 — 宣传视频",
+  "compositions": [
+    "main"
+  ]
+}
