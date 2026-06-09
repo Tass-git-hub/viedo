@@ -1,0 +1,20 @@
+﻿# 项目杂文件
+node_modules/
+chapters-v5/
+compositions/
+index_backup.html
+*.txt
+*.bat
+*.cjs
+*.mjs
+*.json
+*.md
+*.json
+extract_*
+feishu_*
+pdf_*
+info*
+lint*
+run_check.bat
+# 排除自己
+!.gitignore
